@@ -19,6 +19,13 @@ jobs:
           unzip -o FujiMonitor-src.zip
           ls -la
 
+      - name: Generate 1024x1024 PNG AppIcon from WebP
+        run: |
+          if [ -f FujiMonitor/Resources/AppIconSource.webp ]; then
+            sips -s format png -z 1024 1024 FujiMonitor/Resources/AppIconSource.webp --out FujiMonitor/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png
+            ls -lh FujiMonitor/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png
+          fi
+
       - name: Show Xcode version
         run: xcodebuild -version
 
