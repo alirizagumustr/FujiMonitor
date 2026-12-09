@@ -41,14 +41,14 @@ jobs:
       - name: Prepare artifacts
         run: |
           mkdir -p android-dist
-          cp android/app/build/outputs/apk/release/app-release.apk android-dist/FujifilmEkran-v3.0-release.apk
-          cp android/app/build/outputs/apk/debug/app-debug.apk android-dist/FujifilmEkran-v3.0-debug.apk
-          cp android/app/build/outputs/bundle/release/app-release.aab android-dist/FujifilmEkran-v3.0-playstore.aab
+          cp android/app/build/outputs/apk/release/app-release.apk android-dist/GumusEkran-V0.1-Android.apk
+          cp android/app/build/outputs/apk/debug/app-debug.apk android-dist/GumusEkran-V0.1-debug.apk
+          cp android/app/build/outputs/bundle/release/app-release.aab android-dist/GumusEkran-V0.1-GooglePlay.aab
           ls -lh android-dist
 
       - name: Upload Android APK & AAB artifacts
         uses: actions/upload-artifact@v4
         with:
-          name: FujifilmEkran-android-v3.0
+          name: GumusEkran-V0.1-Android
           path: android-dist
           retention-days: 30

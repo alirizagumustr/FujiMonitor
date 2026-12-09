@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - main
+      - master
   workflow_dispatch:
 
 jobs:
@@ -16,7 +17,9 @@ jobs:
 
       - name: Extract source archive
         run: |
-          unzip -o FujiMonitor-src.zip
+          if [ -f FujiMonitor-src.zip ]; then
+            unzip -o FujiMonitor-src.zip
+          fi
           ls -la
 
       - name: Generate 1024x1024 PNG AppIcon from WebP
@@ -53,12 +56,12 @@ jobs:
           mkdir -p dist/Payload
           cp -R build/Build/Products/Release-iphoneos/FujiMonitor.app dist/Payload/
           cd dist
-          zip -r ../FujiMonitor-unsigned.ipa Payload
-          ls -lh ../FujiMonitor-unsigned.ipa
+          zip -r ../GumusEkran-V0.1-iOS.ipa Payload
+          ls -lh ../GumusEkran-V0.1-iOS.ipa
 
       - name: Upload IPA artifact
         uses: actions/upload-artifact@v4
         with:
-          name: FujiMonitor-unsigned-ipa
-          path: FujiMonitor-unsigned.ipa
+          name: GumusEkran-V0.1-iOS
+          path: GumusEkran-V0.1-iOS.ipa
           retention-days: 30
