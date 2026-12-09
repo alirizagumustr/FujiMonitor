@@ -12,7 +12,7 @@
 </p>
 
 ![Platform](https://img.shields.io/badge/Platform-iOS%2016%2B%20%7C%20Android%208%2B-black?style=flat-square)
-![Version](https://img.shields.io/badge/Version-3.3.0-FF6B1A?style=flat-square)
+![Version](https://img.shields.io/badge/Version-V0.1-FF6B1A?style=flat-square)
 ![Protocol](https://img.shields.io/badge/Protocol-USB--C%20PTP-1f6feb?style=flat-square)
 ![Privacy](https://img.shields.io/badge/Privacy-Zero%20Data%20Collection-2ea043?style=flat-square)
 
@@ -115,5 +115,5 @@ The app is strictly a read-only external monitor — **not** a remote controller
 ---
 
 <div align="center">
-  <sub>Gümüş Ekran v3.3.0 • Developed by <strong>Ali Rıza Gümüş</strong></sub>
+  <sub>Gümüş Ekran V0.1 • Developed by <strong>Ali Rıza Gümüş</strong></sub>
 </div>
